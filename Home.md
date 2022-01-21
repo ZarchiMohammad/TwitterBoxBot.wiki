@@ -1,5 +1,5 @@
-# Welcome to the [TwitterBoxBot](https://t.me/TwitterBoxBot) wiki!<br>
-## Bot Abilities:<br>
+## Welcome to the [TwitterBoxBot](https://t.me/TwitterBoxBot) wiki!<br>
+### Bot Abilities:<br>
 **v1**: Detect user shadowban limitation.<br>
 **v2**: Preview user profile picture and details.<br>
 **v3**: Add 🇮🇷 Fa (فارسی) language.<br>
